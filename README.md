@@ -44,6 +44,8 @@ This script builds the challenge and solution modules, exports their dependencie
 
 ## Verification
 
+**Comparator passed all eight targets** in [the distributed archive](missing-linnik-lean.zip). Its SHA-256 matches the [published checksum](missing-linnik-lean.zip.sha256), and all 163 Lean files match the source hashes from the passing run. Inside the ZIP, see `Verification/2026-10-25/comparator-current.log` for the kernel acceptance message and `comparator-current.exit` in the same directory for the exit code (0).
+
 On **25 October 2026**, all **163 project Lean modules** compiled freshly against the cached, pinned dependencies. Fresh exports passed independent kernel replay with `leanchecker`, and the normal sandboxed Comparator accepted all **eight statements** listed above.
 
 The recorded run used native Windows compilation and exports, followed by Comparator in Ubuntu WSL. It was not a clean Linux source rebuild. Build results, per-module logs, source and export hashes, and kernel and Comparator outputs are in `Verification/2026-10-25/` inside the archive.
